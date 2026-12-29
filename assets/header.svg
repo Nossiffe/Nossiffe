@@ -1,48 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Pierre-Eric Tessa — Tech Lead .NET, Angular et Azure, Genève">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1a4fd6"/>
-      <stop offset="1" stop-color="#0f1b2d"/>
-    </linearGradient>
-    <linearGradient id="wave1" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffffff" stop-opacity=".10"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity=".02"/>
-    </linearGradient>
-    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffffff" stop-opacity=".07"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity=".015"/>
-    </linearGradient>
-  </defs>
-
-  <rect width="1200" height="200" fill="url(#bg)"/>
-
-  <path fill="url(#wave1)" d="M0,150 C200,110 380,180 600,150 C820,120 1000,185 1200,145 L1200,200 L0,200 Z">
-    <animate attributeName="d" dur="9s" repeatCount="indefinite"
-      values="M0,150 C200,110 380,180 600,150 C820,120 1000,185 1200,145 L1200,200 L0,200 Z;
-              M0,145 C220,180 400,115 600,155 C800,190 1020,115 1200,155 L1200,200 L0,200 Z;
-              M0,150 C200,110 380,180 600,150 C820,120 1000,185 1200,145 L1200,200 L0,200 Z"/>
-  </path>
-  <path fill="url(#wave2)" d="M0,170 C260,140 460,195 700,165 C920,140 1060,190 1200,165 L1200,200 L0,200 Z">
-    <animate attributeName="d" dur="7s" repeatCount="indefinite"
-      values="M0,170 C260,140 460,195 700,165 C920,140 1060,190 1200,165 L1200,200 L0,200 Z;
-              M0,165 C240,195 480,140 700,175 C940,195 1080,145 1200,175 L1200,200 L0,200 Z;
-              M0,170 C260,140 460,195 700,165 C920,140 1060,190 1200,165 L1200,200 L0,200 Z"/>
-  </path>
-
-  <circle cx="1075" cy="52" r="3" fill="#ffffff" opacity=".35"/>
-  <circle cx="1120" cy="84" r="2" fill="#ffffff" opacity=".25"/>
-  <circle cx="1040" cy="100" r="2.5" fill="#ffffff" opacity=".2"/>
-  <circle cx="90" cy="45" r="2.5" fill="#ffffff" opacity=".25"/>
-  <circle cx="140" cy="72" r="2" fill="#ffffff" opacity=".2"/>
-
-  <text x="600" y="92" text-anchor="middle" fill="#ffffff"
-        font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">
-    Pierre-Eric Tessa
-    <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
-  </text>
-  <text x="600" y="128" text-anchor="middle" fill="#c9d7f7"
-        font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="1">
-    Tech Lead · .NET &amp; Angular &amp; Azure · Genève
-    <animate attributeName="opacity" from="0" to="1" begin="0.4s" dur="1.2s" fill="freeze"/>
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600" role="img" aria-label="Pierre-Eric Tessa, Tech Lead .NET and Senior Software Engineer. Modernising business-critical .NET platforms without interruption.">
+<defs>
+  <radialGradient id="glow" cx="0.88" cy="0.92" r="0.75">
+    <stop offset="0" stop-color="#2A5FC8" stop-opacity="0.55"/>
+    <stop offset="0.45" stop-color="#1C4FB5" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#05070D" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx="0.05" cy="0.0" r="0.55">
+    <stop offset="0" stop-color="#0E1B3A" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#05070D" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="streak" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#8FC0FF" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#D9E9FF" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#8FC0FF" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="mark" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#5AA0F0"/>
+    <stop offset="1" stop-color="#1C4FB5"/>
+  </linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0C1324" stop-opacity="0.92"/>
+    <stop offset="1" stop-color="#0B1222" stop-opacity="0.92"/>
+  </linearGradient>
+</defs>
+<rect width="1600" height="600" fill="#05070D"/>
+<rect width="1600" height="600" fill="url(#glow2)"/>
+<rect width="1600" height="600" fill="url(#glow)"/>
+<path d="M 700 640 L 1640 80" stroke="url(#streak)" stroke-width="2"/>
+<rect x="80" y="70" width="80" height="80" rx="20" fill="url(#mark)"/>
+<text x="120" y="123" font-family="Poppins" font-size="29" font-weight="600" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">PT</text>
+<text x="184" y="108" font-family="Poppins" font-size="52" font-weight="600" fill="#F4F6FA" text-anchor="start" letter-spacing="-0.5">Pierre-Eric Tessa</text>
+<text x="184" y="144" font-family="Poppins" font-size="24" font-weight="500" fill="#B9C3D4" text-anchor="start" letter-spacing="0">Tech Lead .NET · Senior Software Engineer</text>
+<text x="80" y="258" font-family="Poppins" font-size="44" font-weight="600" fill="#F4F6FA" text-anchor="start" letter-spacing="-0.6">Modernising business-critical</text>
+<text x="80" y="314" font-family="Poppins" font-size="44" font-weight="600" fill="#F4F6FA" text-anchor="start" letter-spacing="-0.6">.NET platforms</text>
+<text x="80" y="370" font-family="Poppins" font-size="44" font-weight="600" fill="#66749A" text-anchor="start" letter-spacing="-0.6">without interruption.</text>
+<circle cx="86" cy="522" r="6" fill="#3987E5"/>
+<text x="104" y="529" font-family="Geist Mono" font-size="21" font-weight="400" fill="#8FC0FF" text-anchor="start" letter-spacing="0.3">.NET · Angular · Azure · Geneva · Swiss B permit</text>
+<rect x="790" y="62" width="740" height="470" rx="24" fill="url(#card)" stroke="#1A2438" stroke-width="1.5"/>
+<text x="818" y="114" font-family="Geist Mono" font-size="18" font-weight="400" fill="#8B95A8" text-anchor="start" letter-spacing="0">continuous modernisation</text>
+<circle cx="1172.8" cy="108" r="6" fill="#3DDC97"/>
+<text x="1502" y="114" font-family="Geist Mono" font-size="18" font-weight="400" fill="#B9C3D4" text-anchor="end" letter-spacing="0">in production · zero downtime</text>
+<line x1="884" y1="184" x2="1502" y2="184" stroke="#3DDC97" stroke-width="3.5"/>
+<circle cx="1037.0" cy="184" r="11" fill="#0C1324" stroke="#3DDC97" stroke-width="3.5"/>
+<circle cx="1193.0" cy="184" r="11" fill="#0C1324" stroke="#3DDC97" stroke-width="3.5"/>
+<circle cx="1349.0" cy="184" r="11" fill="#0C1324" stroke="#3DDC97" stroke-width="3.5"/>
+<text x="818" y="274.0" font-family="Geist Mono" font-size="18" font-weight="400" fill="#8B95A8" text-anchor="start" letter-spacing="0">back</text>
+<text x="818" y="384.0" font-family="Geist Mono" font-size="18" font-weight="400" fill="#8B95A8" text-anchor="start" letter-spacing="0">front</text>
+<rect x="884" y="220" width="150" height="96" rx="10" fill="none" stroke="#26324A" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="898" y="259.0" font-family="Geist" font-size="17" font-weight="500" fill="#8B95A8" text-anchor="start" letter-spacing="0">.NET</text>
+<text x="898" y="285.0" font-family="Geist" font-size="17" font-weight="500" fill="#8B95A8" text-anchor="start" letter-spacing="0">Framework 4.x</text>
+<rect x="884" y="330" width="150" height="96" rx="10" fill="none" stroke="#26324A" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="898" y="382.0" font-family="Geist" font-size="22" font-weight="500" fill="#8B95A8" text-anchor="start" letter-spacing="0">Angular 8</text>
+<rect x="1040" y="220" width="150" height="96" rx="10" fill="#111A2E" stroke="#26324A" stroke-width="1.2"/>
+<text x="1054" y="272.0" font-family="Geist" font-size="24" font-weight="500" fill="#F4F6FA" text-anchor="start" letter-spacing="0">.NET 6</text>
+<rect x="1040" y="330" width="150" height="96" rx="10" fill="#111A2E" stroke="#26324A" stroke-width="1.2"/>
+<text x="1054" y="382.0" font-family="Geist" font-size="24" font-weight="500" fill="#F4F6FA" text-anchor="start" letter-spacing="0">Angular 15</text>
+<rect x="1196" y="220" width="150" height="96" rx="10" fill="#111A2E" stroke="#26324A" stroke-width="1.2"/>
+<text x="1210" y="272.0" font-family="Geist" font-size="24" font-weight="500" fill="#F4F6FA" text-anchor="start" letter-spacing="0">.NET 8</text>
+<rect x="1196" y="330" width="150" height="96" rx="10" fill="#111A2E" stroke="#26324A" stroke-width="1.2"/>
+<text x="1210" y="382.0" font-family="Geist" font-size="24" font-weight="500" fill="#F4F6FA" text-anchor="start" letter-spacing="0">Angular 19</text>
+<rect x="1352" y="220" width="150" height="96" rx="10" fill="#0E1B3A" stroke="#3987E5" stroke-width="1.5"/>
+<text x="1366" y="272.0" font-family="Geist" font-size="24" font-weight="500" fill="#F4F6FA" text-anchor="start" letter-spacing="0">.NET 10</text>
+<text x="1488" y="304" font-family="Geist Mono" font-size="15" font-weight="400" fill="#8FC0FF" text-anchor="end" letter-spacing="0">current</text>
+<rect x="1352" y="330" width="150" height="96" rx="10" fill="#0E1B3A" stroke="#3987E5" stroke-width="1.5"/>
+<text x="1366" y="382.0" font-family="Geist" font-size="24" font-weight="500" fill="#F4F6FA" text-anchor="start" letter-spacing="0">Angular 22</text>
+<text x="1488" y="414" font-family="Geist Mono" font-size="15" font-weight="400" fill="#8FC0FF" text-anchor="end" letter-spacing="0">current</text>
+<text x="888" y="464" font-family="Geist Mono" font-size="18" font-weight="400" fill="#8B95A8" text-anchor="start" letter-spacing="0">legacy</text>
+<text x="1044" y="464" font-family="Geist Mono" font-size="18" font-weight="400" fill="#8B95A8" text-anchor="start" letter-spacing="0">tested,</text>
+<text x="1044" y="488" font-family="Geist Mono" font-size="18" font-weight="400" fill="#8B95A8" text-anchor="start" letter-spacing="0">reversible</text>
+<text x="1200" y="464" font-family="Geist Mono" font-size="18" font-weight="400" fill="#8B95A8" text-anchor="start" letter-spacing="0">tested,</text>
+<text x="1200" y="488" font-family="Geist Mono" font-size="18" font-weight="400" fill="#8B95A8" text-anchor="start" letter-spacing="0">reversible</text>
+<text x="1356" y="464" font-family="Geist Mono" font-size="18" font-weight="400" fill="#8B95A8" text-anchor="start" letter-spacing="0">kept</text>
+<text x="1356" y="488" font-family="Geist Mono" font-size="18" font-weight="400" fill="#8B95A8" text-anchor="start" letter-spacing="0">up to date</text>
 </svg>
